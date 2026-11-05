@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of cortical processing of interaural coherence (Luke et al. 2022)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 converted recordings of adult listeners during an auditory task with stimuli varying in interaural coherence. The data were collected to investigate human cortical processing of interaural coherence, and are provided in BIDS-NIRS format with SNIRF files. Events mark the interaural coherence conditions (e.g., IAC100, IAC089, IAC050, IAC025, IAC000) and a control condition.",
+  "methods_description": "fNIRS data were recorded at two wavelengths (760 and 850 nm) during the InterauralCoherence task and stored as SNIRF files. Optode positions are 3D. Events were provided in the source BIDS events.tsv files.",
+  "license": "unknown",
+  "dataset_type": "raw",
   "authors": {
     "Robert Luke": {
       "orcid": "0000-0002-4930-8351"
@@ -11,6 +16,26 @@
     "Jaime A. Undurraga": {},
     "David McAlpine": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "interaural coherence"
+    },
+    {
+      "term": "auditory cortex"
+    },
+    {
+      "term": "auditory processing"
+    },
+    {
+      "term": "binaural hearing"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1016/j.isci.2022.104181",
@@ -28,43 +53,24 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Human cortical processing of interaural coherence (fNIRS)",
-  "license": "unknown",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "574 MB (21 files)"
+    "1.06 GB (22 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of human cortical responses to auditory stimuli varying in interaural coherence (IAC). The release contains 20 SNIRF recordings in BIDS-NIRS format (about 18.9 hours in total) from the InterauralCoherence task, with stimulus conditions ranging from IAC 0 to IAC 100 plus a control. The data accompany the iScience article on cortical processing of interaural coherence.",
-  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (760 and 850 nm) during an interaural coherence listening task with several IAC levels (0, 25, 50, 89, 100) and a control condition. Data were converted to BIDS-NIRS from SNIRF without filtering, resampling, or rescaling; optode 3D positions were retained from the source.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "interaural coherence"
-    },
-    {
-      "term": "auditory cortex"
-    },
-    {
-      "term": "spatial hearing"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "SNIRF"
-    }
-  ],
-  "source_hash": "a728906c7f28a4e6d5757a99c5345d0e20cea4021b788c2a17b888f26ca9b4bc"
+  "source_hash": "c8e2f27cc0c7817d19109110309518da3954768cf465b580e0a40e3cdf53fa08"
 }
