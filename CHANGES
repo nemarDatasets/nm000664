@@ -1,3 +1,9 @@
+1.0.2
+  - sourcedata/osf_tyzag/ unchanged (1 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "fNIRS of cortical processing of interaural coherence (Luke et al. 2022)" (was "Human cortical processing of interaural coherence (fNIRS)").
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (1 files, 540,447,264 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 4efc8a880f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

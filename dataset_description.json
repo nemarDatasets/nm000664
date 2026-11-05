@@ -1,5 +1,5 @@
 {
-  "Name": "Human cortical processing of interaural coherence (fNIRS)",
+  "Name": "fNIRS of cortical processing of interaural coherence (Luke et al. 2022)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "unknown",
