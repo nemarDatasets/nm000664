@@ -1,0 +1,12 @@
+{
+  "id": "osf_tyzag",
+  "cid": "osf:tyzag",
+  "format": "snirf",
+  "n_selected": 20,
+  "n_ok": 20,
+  "n_fail": 0,
+  "subjects": 20,
+  "hours": 18.91,
+  "rt_all": true,
+  "converter_commit": "4efc8a880f"
+}
