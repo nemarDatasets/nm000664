@@ -1,0 +1,70 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Robert Luke": {
+      "orcid": "0000-0002-4930-8351"
+    },
+    "Hamish Innes-Brown": {
+      "orcid": "0000-0002-1512-2823"
+    },
+    "Jaime A. Undurraga": {},
+    "David McAlpine": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.isci.2022.104181",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000664",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000664",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Human cortical processing of interaural coherence (fNIRS)",
+  "license": "unknown",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "574 MB (21 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of human cortical responses to auditory stimuli varying in interaural coherence (IAC). The release contains 20 SNIRF recordings in BIDS-NIRS format (about 18.9 hours in total) from the InterauralCoherence task, with stimulus conditions ranging from IAC 0 to IAC 100 plus a control. The data accompany the iScience article on cortical processing of interaural coherence.",
+  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (760 and 850 nm) during an interaural coherence listening task with several IAC levels (0, 25, 50, 89, 100) and a control condition. Data were converted to BIDS-NIRS from SNIRF without filtering, resampling, or rescaling; optode 3D positions were retained from the source.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "interaural coherence"
+    },
+    {
+      "term": "auditory cortex"
+    },
+    {
+      "term": "spatial hearing"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
+  "source_hash": "a728906c7f28a4e6d5757a99c5345d0e20cea4021b788c2a17b888f26ca9b4bc"
+}
