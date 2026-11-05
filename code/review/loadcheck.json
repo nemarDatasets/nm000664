@@ -1,0 +1,521 @@
+{
+ "id": "osf_tyzag",
+ "n_files": 20,
+ "checked": 20,
+ "files": [
+  {
+   "file": "sub-01/ses-01/nirs/sub-01_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 7.8125,
+   "n_times": 29577,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 125,
+   "annotations": 125,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2090351
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/ses-01/nirs/sub-02_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 7.812499999999998,
+   "n_times": 30118,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 125,
+   "annotations": 125,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.278174
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-01/nirs/sub-03_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 7.812499999999999,
+   "n_times": 30841,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 125,
+   "annotations": 125,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.32119125
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/ses-01/nirs/sub-04_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 7.812499999999999,
+   "n_times": 31284,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 125,
+   "annotations": 125,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.33002715
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/ses-01/nirs/sub-05_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 7.812499999999999,
+   "n_times": 30792,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 125,
+   "annotations": 125,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.27768740000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/ses-01/nirs/sub-06_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 7.812499999999999,
+   "n_times": 31640,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 125,
+   "annotations": 125,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1683164
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/ses-01/nirs/sub-07_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 7.812499999999999,
+   "n_times": 31108,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 125,
+   "annotations": 125,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3000326
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/ses-01/nirs/sub-08_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 7.812499999999999,
+   "n_times": 31474,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 125,
+   "annotations": 125,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2397498
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/ses-01/nirs/sub-09_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 7.812499999999999,
+   "n_times": 31049,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 125,
+   "annotations": 125,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19728584999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/ses-01/nirs/sub-10_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 7.812499999999999,
+   "n_times": 30906,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 125,
+   "annotations": 125,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21043675
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/ses-01/nirs/sub-11_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 3.9062500000000004,
+   "n_times": 11623,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.35340594999999997
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/ses-01/nirs/sub-12_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 3.90625,
+   "n_times": 10918,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25711635
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/ses-01/nirs/sub-13_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 3.90625,
+   "n_times": 12343,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.28188124999999997
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/ses-01/nirs/sub-14_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 3.90625,
+   "n_times": 10739,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.30842115000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/ses-01/nirs/sub-15_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 3.90625,
+   "n_times": 11225,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.24733349999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/ses-01/nirs/sub-16_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 3.90625,
+   "n_times": 10808,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.26491410000000004
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/ses-01/nirs/sub-17_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 3.90625,
+   "n_times": 11144,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.161657
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/ses-01/nirs/sub-18_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 3.90625,
+   "n_times": 11017,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.28851265000000004
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/ses-01/nirs/sub-19_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 3.90625,
+   "n_times": 10850,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.28573205
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/ses-01/nirs/sub-20_ses-01_task-InterauralCoherence_nirs.snirf",
+   "warnings": [],
+   "n_ch": 176,
+   "types": {
+    "fnirs_cw_amplitude": 176
+   },
+   "n_fnirs": 176,
+   "sfreq": 3.90625,
+   "n_times": 10862,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3365926
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 3520
+ },
+ "sfreqs": [
+  3.90625,
+  3.9062500000000004,
+  7.812499999999998,
+  7.812499999999999,
+  7.8125
+ ],
+ "annotations_total": 2250,
+ "verdict": "LOAD_OK",
+ "seconds": 19.6
+}

@@ -1,0 +1,45 @@
+{
+ "id": "osf_tyzag",
+ "cid": "osf:tyzag",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 601,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 400,
+   "warning:JSON_KEY_RECOMMENDED": 181,
+   "warning:TSV_ADDITIONAL_COLUMNS_UNDEFINED": 20
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 20,
+  "ok": 20,
+  "data_exact": 20,
+  "n_times_ok": 20,
+  "time_equal": 20,
+  "mne_ok": 20
+ },
+ "events": {
+  "expected": 2250,
+  "tsv": 2250,
+  "src_stim_rows": 2291,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 20
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 126,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 126,
+ "bytes": 601992403,
+ "subjects": 20,
+ "hours": 18.91,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

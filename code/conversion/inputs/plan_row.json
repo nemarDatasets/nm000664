@@ -1,0 +1,18 @@
+{
+ "id": "osf_tyzag",
+ "cid": "osf:tyzag",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "18.91",
+ "participants": "20",
+ "format": "snirf",
+ "device": "unknown",
+ "licence": "unknown",
+ "size_gb": "0.54",
+ "n_files": "1",
+ "bids_compliant": "partial",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/tyzag",
+ "title": "Human cortical processing of interaural coherence"
+}
