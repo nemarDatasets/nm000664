@@ -62,3 +62,11 @@ Data from the article Human cortical processing of interaural coherence Robert L
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 3 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.isci.2022.104181
+
+## Ethics
+
+From the source publication (doi:10.1016/j.isci.2022.104181; text read at https://europepmc.org/article/PMC/PMC9051632):
+
+> All data were collected under the Macquarie University Ethics Application Reference 52020640814625 and all participants provided informed consent to participate in the experiments.
+
+`EthicsApprovals` in dataset_description.json gives the committee and approval number as printed there.

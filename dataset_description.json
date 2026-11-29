@@ -26,5 +26,9 @@
       "URL": "https://osf.io/tyzag/"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.isci.2022.104181)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.isci.2022.104181).",
+  "EthicsApprovals": [
+    "Macquarie University Ethics Application Reference 52020640814625"
+  ],
+  "Version": "1.0.1"
 }

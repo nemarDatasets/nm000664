@@ -1,3 +1,7 @@
+1.0.1 2026-11-29
+  - Added EthicsApprovals to dataset_description.json and an Ethics section to the README, quoted verbatim from https://doi.org/10.1016/j.isci.2022.104181.
+  - Version in dataset_description.json set to 1.0.1. No data file changed.
+
 1.0.2
   - sourcedata/osf_tyzag/ unchanged (1 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
