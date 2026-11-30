@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of cortical processing of interaural coherence (Luke et al. 2022)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 recordings in a study of human cortical processing of interaural coherence. Auditory stimuli with varying interaural coherence levels (e.g., IAC 100, 089, 050, 025, 000) were presented while hemodynamic responses were measured at 760 and 850 nm. The data are converted to BIDS-NIRS (SNIRF format) from the original public OSF release.",
-  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (760 and 850 nm) during an interaural coherence listening task, with stimulus events annotated per run. Data were stored in SNIRF format and organized according to BIDS-NIRS.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from adult listeners exposed to auditory stimuli varying in interaural coherence (IAC), used to study human cortical processing of interaural coherence. The data are provided in BIDS-NIRS format (SNIRF) with 20 recordings, two wavelengths (760 and 850 nm), and event annotations for the IAC conditions and a control.",
+  "methods_description": "fNIRS recordings acquired at 760 and 850 nm during an interaural coherence task with conditions at multiple IAC levels (e.g., 100%, 89%, 50%, 25%, 0%) plus a control. Data were converted to BIDS-NIRS with SNIRF files and 3D optode positions, without filtering or resampling of the signals.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -27,15 +27,13 @@
       "term": "auditory cortex"
     },
     {
+      "term": "binaural hearing"
+    },
+    {
       "term": "auditory processing"
     },
     {
       "term": "SNIRF"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -75,5 +73,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "1c86c6e8770a09715bf3afc02869ac757ee8b518819c5044b62ff74e21b6c8b2"
+  "source_hash": "8058c43a1cddcfd1addffd3459e18d378ad60f4485a1c2e433d882475262e356"
 }
