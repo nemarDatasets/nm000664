@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS of cortical processing of interaural coherence (Luke et al. 2022)",
+  "Name": "Human cortical processing of interaural coherence",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "unknown",
@@ -18,7 +18,7 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "4efc8a880f",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS for this NEMAR deposit"
     }
   ],
   "SourceDatasets": [
@@ -30,5 +30,5 @@
   "EthicsApprovals": [
     "Macquarie University Ethics Application Reference 52020640814625"
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }

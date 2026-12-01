@@ -1,10 +1,15 @@
-# fNIRS of cortical processing of interaural coherence (Luke et al. 2022)
+# Human cortical processing of interaural coherence
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR BIDS deposit converted from the public source release to BIDS-NIRS (BIDS 1.10, SNIRF) without signal changes. Please cite the original release (see Citation).
 
 ## Original description (repository metadata, shortened)
 
 Data from the article Human cortical processing of interaural coherence Robert Luke, Hamish Innes- Brown, Jaime A. Undurraga, David McAlpine https://doi.org/10.1016/j.isci.2022.104181 Data is provided in BIDS format along with a small example
+
+
+## Citation and contact
+
+Robert Luke, Hamish Innes-Brown, Jaime A. Undurraga, David McAlpine. "Human cortical processing of interaural coherence". https://osf.io/tyzag/. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -14,6 +19,17 @@ Data from the article Human cortical processing of interaural coherence Robert L
 - Publication year: 2022
 - Licence stated by the source: unknown (no licence stated; private copy, not for redistribution)
 - Associated paper: doi:10.1016/j.isci.2022.104181 (Human cortical processing of interaural coherence) [paper link (confirmed, repo;title)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: unknown. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (confirmation was requested from the author and is pending).
+- Ethics approvals recorded in dataset_description.json: Macquarie University Ethics Application Reference 52020640814625.
+
+
+## At a glance
+
+- 20 participant(s); 20 SNIRF recording(s); task(s): InterauralCoherence; device (sidecar): SNIRF; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
