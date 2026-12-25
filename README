@@ -9,6 +9,7 @@ This is a BIDS-NIRS copy of the public OSF release. Signal samples, time vectors
 ## Contents
 
 - 20 participants, one session and one SNIRF recording each, task InterauralCoherence, about 18.9 hours in total.
+- Each recording has 176 channels (88 source-detector pairs at two wavelengths, 760 and 850 nm), stored as continuous-wave amplitude.
 - The recordings fall into two groups that differ in conditions and sampling rate:
   - sub-01 to sub-10: 7.8125 Hz; conditions IAC100, IAC050, IAC025, IAC000 and Control (25 events each, 125 per recording).
   - sub-11 to sub-20: 3.90625 Hz; conditions IAC100, IAC089, IAC000 and Control (25 events each, 100 per recording).
