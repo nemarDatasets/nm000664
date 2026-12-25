@@ -1,7 +1,7 @@
 {
  "cid": "osf:tyzag",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/tyzag",
+ "target_dir": "/path/to/local",
  "time": "2026-11-04T13:51:59Z",
  "recordings": [
   {

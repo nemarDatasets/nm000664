@@ -1,7 +1,7 @@
 {
  "id": "osf_tyzag",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_tyzag/bids",
+ "tree": "/path/to/local",
  "n_recordings": 20,
  "n_read": 20,
  "read_errors": [],

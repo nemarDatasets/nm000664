@@ -1,8 +1,8 @@
 # Review packet: osf_tyzag
 
 - cid: osf:tyzag | family: snirf | census format: snirf | device: unknown | licence: unknown | census hours 18.91 | census participants 20
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_tyzag/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/4efc8a880f/scripts/fnirs_bids (commit 4efc8a880f)
+- BIDS tree: /path/to/local
+- converter snapshot: /path/to/local (commit 4efc8a880f)
 - dataset config: none (template defaults)
 
 ## Gate report

@@ -1,3 +1,10 @@
+1.0.5	2026-12-25
+	- License set to CC-BY-4.0 following the licence now stated on the OSF source project; official LICENSE added.
+	- README rewritten to match the files, including the two recording groups, their conditions and sampling rates.
+	- Manufacturer and model (NIRx NIRScout) taken from the paper; full ethics sentence quoted.
+	- Source version recorded; local build paths and contact addresses removed from code/.
+	- No recording, channel or event file changed.
+
 1.0.4 2026-12-01
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Enrichment: Name 'fNIRS of cortical processing of interaural coherence (Luke et al. 2022)' -> author title.

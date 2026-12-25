@@ -1,90 +1,47 @@
 # Human cortical processing of interaural coherence
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+## Overview
 
-NEMAR BIDS deposit converted from the public source release to BIDS-NIRS (BIDS 1.10, SNIRF) without signal changes. Please cite the original release (see Citation).
+fNIRS recordings made while participants passively listened to 400 Hz bandpass noise bursts (centred at 500 Hz, 5 s each, randomised order) with varying interaural coherence (IAC), while watching a silent subtitled film. Data were acquired with a NIRx NIRScout device (16 sources, 16 detectors, 760 and 850 nm) over the superior temporal gyrus and inferior parietal lobe (Luke et al. 2022).
 
-## Original description (repository metadata, shortened)
+This is a BIDS-NIRS copy of the public OSF release. Signal samples, time vectors and probe layout come from the source SNIRF files; only SNIRF metadata tags were rewritten (subject label, date reduced or removed).
 
-Data from the article Human cortical processing of interaural coherence Robert Luke, Hamish Innes- Brown, Jaime A. Undurraga, David McAlpine https://doi.org/10.1016/j.isci.2022.104181 Data is provided in BIDS format along with a small example
+## Contents
 
-
-## Citation and contact
-
-Robert Luke, Hamish Innes-Brown, Jaime A. Undurraga, David McAlpine. "Human cortical processing of interaural coherence". https://osf.io/tyzag/. This deposit is a signal-identical BIDS conversion of that release.
-
-## Source
-
-- Repository: osf (osf:tyzag)
-- URL: https://osf.io/tyzag/
-- Creators (repository metadata): Robert Luke
-- Publication year: 2022
-- Licence stated by the source: unknown (no licence stated; private copy, not for redistribution)
-- Associated paper: doi:10.1016/j.isci.2022.104181 (Human cortical processing of interaural coherence) [paper link (confirmed, repo;title)]
-
-
-## Licence and ethics status (2026-12-01)
-
-- Licence recorded for this deposit: unknown. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (confirmation was requested from the author and is pending).
-- Ethics approvals recorded in dataset_description.json: Macquarie University Ethics Application Reference 52020640814625.
-
-
-## At a glance
-
-- 20 participant(s); 20 SNIRF recording(s); task(s): InterauralCoherence; device (sidecar): SNIRF; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 20 of 20 selected (snirf files in the release); subjects: 20; total duration: 18.91 h.
-- fNIRS recording files found by the census, by format: {'snirf': 20}. Only the snirf files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'ipynb': 9, 'ds_store': 4, 'py': 2, 'png': 2, '': 1, 'eps': 1}. They stay available from the source repository.
-- Tasks (BIDS task labels): InterauralCoherence.
-- Wavelengths (census, nm): 760; 850.
-- Signal type: channels.tsv type/units/status of 20 runs are those stated by the source BIDS channels.tsv (the SNIRF dataType is kept as exported by the authors).
+- 20 participants, one session and one SNIRF recording each, task InterauralCoherence, about 18.9 hours in total.
+- The recordings fall into two groups that differ in conditions and sampling rate:
+  - sub-01 to sub-10: 7.8125 Hz; conditions IAC100, IAC050, IAC025, IAC000 and Control (25 events each, 125 per recording).
+  - sub-11 to sub-20: 3.90625 Hz; conditions IAC100, IAC089, IAC000 and Control (25 events each, 100 per recording).
+- The numeric `value` column in events.tsv is the source marker code and differs between the two groups (for example 3 means IAC050 in sub-01 to sub-10 and IAC100 in sub-11 to sub-20). Use `trial_type` to identify conditions.
+- Behavioural experiments and computational modelling described in the paper are not part of this dataset.
 
 ## Participants
 
-- participants.tsv lists the 20 converted subjects. Columns age, sex come from the source participants.tsv or the recording file headers (20 subjects).
-- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Seven adult participants (4 female, 3 male) volunteered for this study, and each condition was completed by a total of 5 participants."
-- Paper text on sex split (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Seven adult participants (4 female, 3 male) volunteered for this study, and each condition was completed by a total of 5 participants."
-- Census value, age range: 25.0-34.0 years (source: BIDS participants.tsv).
-- Census value, population: Healthy (source: paper (gold)).
+participants.tsv copies age (25 to 34 years) and sex from the source participants.tsv, which lists 12 female and 8 male participants. The paper reports "Twenty participants (11 female)"; this copy keeps the values of the source release.
 
-## Conversion
+## Source
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 20 of 20 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- OSF record: https://osf.io/tyzag/ (licence CC-BY 4.0, set on the OSF project on 2026-12-22; files as retrieved 2026-12-25)
+- Paper: https://doi.org/10.1016/j.isci.2022.104181
+- Creators: Robert Luke, Hamish Innes-Brown, Jaime A. Undurraga, David McAlpine
 
-## Optode positions
+## Licence
 
-- Positions stored in the source files were kept as they are (dimensions seen: [3]); coordsystem.json carries the coordinate system stated by the source BIDS coordsystem.json.
-- Census position class: (b) 3D positions, subject/unstated frame.
-
-## Events
-
-- 2250 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- For 20 runs the source BIDS events.tsv was copied as is (it is the curated event list).
-- Condition labels found by the census: Control; Audio/IAC100; Audio/IAC000; Audio/IAC089; Audio/IAC050; Audio/IAC025; 1.0; 15.0; 2.0; 5.0; 6.0; 3.0.
-
-## Known gaps
-
-- no licence stated by the source.
-
-## Source data, code and quality checks (version 1.0.2)
-
-- sourcedata/osf_tyzag/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 3 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.isci.2022.104181
+CC-BY-4.0, the licence of the source OSF project. See LICENSE. Please cite the paper and the OSF record.
 
 ## Ethics
 
-From the source publication (doi:10.1016/j.isci.2022.104181; text read at https://europepmc.org/article/PMC/PMC9051632):
+From the paper (https://doi.org/10.1016/j.isci.2022.104181):
 
 > All data were collected under the Macquarie University Ethics Application Reference 52020640814625 and all participants provided informed consent to participate in the experiments.
 
-`EthicsApprovals` in dataset_description.json gives the committee and approval number as printed there.
+## What is not included
+
+The source analysis code, notebooks and figures were not converted. A sourcedata/ folder present in an earlier version of this copy was removed; the original files are available from the OSF record.
+
+## Code and quality reports
+
+- code/conversion/: record of the converter scripts and inputs used to make this copy.
+- code/processing/: an fNIRS processing script (see code/processing/README).
+- code/qc/: signal unit and channel layout checks.
+- derivatives/neuralreport/: automatically generated signal quality report.

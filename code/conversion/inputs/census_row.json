@@ -94,7 +94,7 @@
  "size_gb": "0.54",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 1 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/tyzag",
+ "local_path": "/path/to/local",
  "mirrors": "none",
  "flags": "none",
  "notes": "measured 18.91 h vs paper 18.91 h (+0%) | measured 20 subjects vs paper 20",
