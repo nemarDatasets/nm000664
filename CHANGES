@@ -1,3 +1,6 @@
+1.0.7	2026-12-25
+	- MeasurementDate in 13 SNIRF files reduced from month to year (year-01-01), as already done in the other 7; signals, time vectors, probe, events and all other fields are unchanged.
+
 1.0.6	2026-12-25
 	- README: corrected the retrieval date of the source files (2026-11-03) and added their upload date on OSF (2022-07-19).
 	- README: channel count per recording added.
