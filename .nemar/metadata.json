@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Human cortical processing of interaural coherence",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 participants who passively listened to 5-second bandpass noise bursts centred at 500 Hz with varying interaural coherence while watching a silent subtitled film. Data were acquired over the superior temporal gyrus and inferior parietal lobe. This is a BIDS-NIRS conversion of the public OSF release accompanying a study of human cortical processing of interaural coherence.",
-  "methods_description": "NIRx NIRScout device with 16 sources and 16 detectors (760 and 850 nm) placed over the superior temporal gyrus and inferior parietal lobe. Participants passively listened to randomised 400 Hz bandpass noise bursts (5 s each) with different interaural coherence levels. Sampling rate was 7.8125 Hz for sub-01 to sub-10 and 3.90625 Hz for sub-11 to sub-20.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 participants who passively listened to 5-second bandpass noise bursts centred at 500 Hz with varying interaural coherence while watching a silent subtitled film. Data cover the superior temporal gyrus and inferior parietal lobe and were used to study human cortical processing of interaural coherence. This is a BIDS-NIRS conversion of the public OSF release.",
+  "methods_description": "Continuous-wave fNIRS was acquired with a NIRx NIRScout device (16 sources, 16 detectors, 760 and 850 nm) over the superior temporal gyrus and inferior parietal lobe. Stimuli were 400 Hz bandpass noise bursts (5 s, randomised order) with different interaural coherence levels. Recordings were sampled at 7.8125 Hz (sub-01 to sub-10) or 3.90625 Hz (sub-11 to sub-20).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,12 @@
       "term": "spatial hearing"
     },
     {
-      "term": "passive listening"
+      "term": "binaural hearing"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -69,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5b070a3f83748d7834c55faac2b5f3c6828e5b2b475b31e6195c3284b2aceb0a"
+  "source_hash": "2b848f7931c3110ef5eef36da30a2c429a97c906550b4ed77b0f965b60fed324"
 }
