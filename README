@@ -1,5 +1,7 @@
 # Human cortical processing of interaural coherence
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 NEMAR BIDS deposit converted from the public source release to BIDS-NIRS (BIDS 1.10, SNIRF) without signal changes. Please cite the original release (see Citation).
 
 ## Original description (repository metadata, shortened)

@@ -1,4 +1,5 @@
 1.0.4 2026-12-01
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Enrichment: Name 'fNIRS of cortical processing of interaural coherence (Luke et al. 2022)' -> author title.
   - Enrichment: deprivate README.
   - Enrichment: deprivate GeneratedBy.
