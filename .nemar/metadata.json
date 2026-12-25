@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Human cortical processing of interaural coherence",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of human cortical responses to auditory stimuli that vary in interaural coherence. Twenty SNIRF recordings were acquired at two wavelengths (760 and 850 nm) during an interaural coherence task, with stimulus events annotated per run. The data support investigation of binaural auditory processing in the human cortex and are provided in BIDS-NIRS format.",
-  "methods_description": "fNIRS data were recorded at 760 and 850 nm with a sampling rate of 7.8125 Hz while participants listened to stimuli with different interaural coherence levels (IAC 100, 089, 050, 025, 000) and a control condition. Recordings are stored in SNIRF format with optode positions and event files per run. Data were collected under Macquarie University ethics approval with informed consent.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of human cortical responses to auditory stimuli that vary in interaural coherence (IAC). The dataset contains 20 SNIRF recordings in BIDS-NIRS format, acquired at 760 and 850 nm. Stimuli were presented at several IAC levels, plus a control condition, in an InterauralCoherence task. It accompanies a study of how the human cortex processes binaural coherence.",
+  "methods_description": "Continuous-wave fNIRS recorded at 760 and 850 nm with a sampling rate of 7.8125 Hz during an auditory interaural coherence task. Stimulus conditions included IAC levels of 100, 89, 50, 25 and 0 percent, plus a control. The recordings were converted to BIDS-NIRS (SNIRF) without signal changes. Data were collected under Macquarie University ethics approval, with informed consent from all participants.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -24,20 +24,18 @@
       "term": "interaural coherence"
     },
     {
-      "term": "Auditory Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
+      "term": "auditory cortex"
     },
     {
       "term": "binaural hearing"
     },
     {
-      "term": "Auditory Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+      "term": "SNIRF"
     },
     {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -73,8 +71,7 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "62503454333329c564a6bc6bdb00bf7397350c113cfe5a156f49618bfc9b7db3"
+  "source_hash": "947358996305612a67c9f34da79c7e196bc84e7a4ef45263cfa2607487353fde"
 }
