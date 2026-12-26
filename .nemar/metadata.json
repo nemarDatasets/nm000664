@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Human cortical processing of interaural coherence",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 adults who passively listened to 5-second bandpass noise bursts centred at 500 Hz with varying interaural coherence while watching a silent subtitled film. Data were acquired with a NIRScout system (16 sources, 16 detectors, 760 and 850 nm) covering the superior temporal gyrus and inferior parietal lobe. The dataset is a BIDS-NIRS conversion of the public OSF release and supports study of human cortical processing of interaural coherence.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout (16 sources, 16 detectors, 760 and 850 nm) over the superior temporal gyrus and inferior parietal lobe. Participants passively listened to randomised 5 s bandpass noise bursts (400 Hz bandwidth, centred at 500 Hz) at several interaural coherence levels, plus a control condition, while watching a silent subtitled film. Sampling rates were 7.8125 Hz (sub-01 to sub-10) and 3.90625 Hz (sub-11 to sub-20).",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 participants who passively listened to 5-second, 400 Hz bandpass noise bursts centred at 500 Hz with varying interaural coherence while watching a silent subtitled film. Data were acquired with a NIRx NIRScout system (16 sources, 16 detectors, 760 and 850 nm) covering the superior temporal gyrus and inferior parietal lobe. This is a BIDS-NIRS conversion of the public OSF release, supporting investigation of human cortical processing of interaural coherence.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout (16 sources, 16 detectors, 760 and 850 nm; 176 channels) over the superior temporal gyrus and inferior parietal lobe. Participants passively listened to randomised 5 s bandpass noise bursts with different interaural coherence levels while watching a silent subtitled film. Sampling rates were 7.8125 Hz (sub-01 to sub-10) and 3.90625 Hz (sub-11 to sub-20).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,15 +27,17 @@
       "term": "auditory cortex"
     },
     {
-      "term": "spatial hearing"
+      "term": "binaural hearing"
+    },
+    {
+      "term": "Auditory Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "passive listening"
     }
   ],
   "related_identifiers": [
@@ -74,5 +76,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "77c569110f3e87cbf1e52a751390616701f6d02c5725e9fe400dc8f2ff1f71b4"
+  "source_hash": "98d15cc87c4425e61bbc1e0d869a96b39379ba8bcc7ddd7683a33138b9bed938"
 }
