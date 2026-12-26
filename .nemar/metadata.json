@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Human cortical processing of interaural coherence",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 participants who passively listened to 5-second bandpass noise bursts centred at 500 Hz with varying interaural coherence while watching a silent subtitled film. Recordings were acquired with a NIRx NIRScout system covering the superior temporal gyrus and inferior parietal lobe, to study human cortical processing of interaural coherence. It is a BIDS-NIRS conversion of the public OSF release.",
-  "methods_description": "NIRx NIRScout continuous-wave fNIRS with 16 sources and 16 detectors (760 and 850 nm; 88 source-detector pairs) placed over the superior temporal gyrus and inferior parietal lobe. Participants passively listened to randomised 5 s bandpass noise bursts at varying interaural coherence. Sampling rates were 7.8125 Hz (sub-01 to sub-10) and 3.90625 Hz (sub-11 to sub-20).",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 adults who passively listened to 5-second bandpass noise bursts centred at 500 Hz with varying interaural coherence while watching a silent subtitled film. Data were acquired with a NIRx NIRScout system covering the superior temporal gyrus and inferior parietal lobe. It is a BIDS-NIRS conversion of the public OSF release accompanying a study of human cortical processing of interaural coherence.",
+  "methods_description": "NIRx NIRScout continuous-wave fNIRS (16 sources, 16 detectors, 760 and 850 nm; 88 source-detector pairs) over superior temporal gyrus and inferior parietal lobe. Participants passively listened to randomised 5 s bandpass noise bursts with varying interaural coherence. Sampling rates were 7.8125 Hz (sub-01 to sub-10) and 3.90625 Hz (sub-11 to sub-20).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,9 @@
       "term": "spatial hearing"
     },
     {
-      "term": "passive listening"
+      "term": "Auditory Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -74,5 +76,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "12b11d20c07cfe58ecc097a788b86b704a68924c2eb49ab862a79b8be34082d3"
+  "source_hash": "fff85ab480da458527669f16d1288ca8f3a77c89db1e4df4f6e53a0d11f57117"
 }
