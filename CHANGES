@@ -1,3 +1,7 @@
+1.0.11	2026-12-26
+	- code/: private cross-references to other NEMAR repositories removed from converter, deposit and datescan scripts (no recording, channel or event file changed).
+	- No recording, channel or event file changed.
+
 1.0.10	2026-12-26
 	- code/conversion/inputs: internal census input file removed (no recording, channel or event file changed).
 
