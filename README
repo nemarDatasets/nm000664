@@ -46,3 +46,6 @@ The source analysis code, notebooks and figures were not converted. A sourcedata
 - code/processing/: an fNIRS processing script (see code/processing/README).
 - code/qc/: signal unit and channel layout checks.
 - derivatives/neuralreport/: automatically generated signal quality report.
+
+## Sampling rates
+Recordings use sampling rates of 3.91 Hz and 7.81 Hz.
