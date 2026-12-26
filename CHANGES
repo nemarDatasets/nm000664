@@ -1,3 +1,5 @@
+1.0.12	2026-12-26
+	- Rebuilt all 20 SNIRF files into clean HDF5 setting MeasurementDate to 1985-01-01 and MeasurementTime to 00:00:00 (0 residual dates/times; signals, time vectors, channels, and events preserved unchanged), and regenerated regular-Git derivatives/neuralreport QC.
 1.0.11	2026-12-26
 	- code/: private cross-references to other NEMAR repositories removed from converter, deposit and datescan scripts (no recording, channel or event file changed).
 	- No recording, channel or event file changed.
