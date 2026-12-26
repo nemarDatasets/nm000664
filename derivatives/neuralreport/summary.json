@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T10:22:22+00:00",
+  "generated_at": "2026-12-26T10:36:29+00:00",
   "dataset_id": "nm000664",
   "dataset_title": "Human cortical processing of interaural coherence",
   "modality": "fnirs",
@@ -208,7 +208,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261226T102142Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261226T103455Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -226,36 +226,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "c4e26bfd1bcd4cd9",
+      "cache_root": "54935264570bbd3c",
       "complete": true
     },
-    "generated_at": "2026-12-26T10:21:42+00:00",
-    "invocation_id": "fa30d79e11864ac599b32ea93bf9bc6f",
+    "generated_at": "2026-12-26T10:34:55+00:00",
+    "invocation_id": "7b5f4d05b25546e9bab7db7305ab7ccc",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0004269629716873169,
-        "overview": 0.0011470615863800049,
-        "data_volume": 0.003591492772102356,
-        "study_overview": 0.7858265340328217,
-        "sensor3d": 0.00042791664600372314,
-        "events": 0.012778148055076599,
-        "evoked": 7.897615432739258e-06,
-        "decoding": 3.5762786865234375e-06,
-        "drop_grid": 5.856156349182129e-06,
-        "encoding": 5.692243576049805e-06,
-        "connectivity": 4.604458808898926e-06,
-        "config": 0.010420039296150208,
-        "runtime": 0.00024591386318206787
+        "verdict": 0.00045043230056762695,
+        "overview": 0.0016926378011703491,
+        "data_volume": 0.0031443387269973755,
+        "study_overview": 0.8921212702989578,
+        "sensor3d": 0.0004504173994064331,
+        "events": 0.020794764161109924,
+        "evoked": 2.4333596229553223e-05,
+        "decoding": 6.601214408874512e-06,
+        "drop_grid": 7.37607479095459e-06,
+        "encoding": 6.571412086486816e-06,
+        "connectivity": 6.616115570068359e-06,
+        "config": 0.015384137630462646,
+        "runtime": 0.00039161741733551025
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-26T10:21:42+00:00",
+      "recorded_at": "2026-12-26T10:34:55+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -263,19 +263,19 @@
         "cluster": "inline",
         "analysis": "77cf1e970aef43f976c35967c7c34b281ebb4adf1d9ff4cf2a113f71960fecb5"
       },
-      "total_s": 19.76292923092842,
-      "accounted_s": 19.47383388876915,
-      "overhead_s": 0.28909534215927124,
+      "total_s": 68.47840259969234,
+      "accounted_s": 68.1643044501543,
+      "overhead_s": 0.31409814953804016,
       "phases": {
-        "events loading (Study.run)": 9.230224013328552,
-        "events url map": 0.024075627326965332,
-        "figures build": 0.002056598663330078,
-        "verdict": 0.0006294846534729004,
-        "report + figures": 10.21684816479683
+        "events loading (Study.run)": 22.000663861632347,
+        "events url map": 10.604697063565254,
+        "figures build": 0.0028346627950668335,
+        "verdict": 0.0007673949003219604,
+        "report + figures": 35.555341467261314
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T102142Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T103455Z_validation.single.html"
   },
   "failures": []
 }
