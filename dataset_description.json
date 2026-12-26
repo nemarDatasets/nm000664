@@ -10,7 +10,7 @@
     "David McAlpine"
   ],
   "ReferencesAndLinks": [
-    "https://osf.io/tyzag/",
+    "https://osf.io/tyzag",
     "https://doi.org/10.1016/j.isci.2022.104181"
   ],
   "GeneratedBy": [
@@ -23,7 +23,7 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://osf.io/tyzag/",
+      "URL": "https://osf.io/tyzag",
       "Version": "2022-07-19"
     }
   ],
@@ -31,5 +31,5 @@
   "EthicsApprovals": [
     "All data were collected under the Macquarie University Ethics Application Reference 52020640814625 and all participants provided informed consent to participate in the experiments."
   ],
-  "Version": "1.0.8"
+  "Version": "1.0.9"
 }
