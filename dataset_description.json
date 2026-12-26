@@ -24,12 +24,12 @@
   "SourceDatasets": [
     {
       "URL": "https://osf.io/tyzag/",
-      "Version": "2026-12-22"
+      "Version": "2022-07-19"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.isci.2022.104181).",
   "EthicsApprovals": [
     "All data were collected under the Macquarie University Ethics Application Reference 52020640814625 and all participants provided informed consent to participate in the experiments."
   ],
-  "Version": "1.0.7"
+  "Version": "1.0.8"
 }

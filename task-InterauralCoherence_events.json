@@ -8,9 +8,20 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition name as stored in the source release",
+    "Levels": {
+      "Audio/IAC100": "Noise burst, interaural coherence label IAC100",
+      "Audio/IAC089": "Noise burst, interaural coherence label IAC089 (sub-11 to sub-20 only)",
+      "Audio/IAC050": "Noise burst, interaural coherence label IAC050 (sub-01 to sub-10 only)",
+      "Audio/IAC025": "Noise burst, interaural coherence label IAC025 (sub-01 to sub-10 only)",
+      "Audio/IAC000": "Noise burst, interaural coherence label IAC000",
+      "Control": "Control condition"
+    }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Marker code as stored in the source file; the code-to-condition assignment differs between sub-01 to sub-10 and sub-11 to sub-20, so use trial_type to identify conditions"
+  },
+  "sample": {
+    "Description": "Sample index of the event onset (onset multiplied by the sampling frequency)"
   }
 }

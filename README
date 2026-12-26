@@ -13,7 +13,7 @@ This is a BIDS-NIRS copy of the public OSF release. Signal samples, time vectors
 - The recordings fall into two groups that differ in conditions and sampling rate:
   - sub-01 to sub-10: 7.8125 Hz; conditions IAC100, IAC050, IAC025, IAC000 and Control (25 events each, 125 per recording).
   - sub-11 to sub-20: 3.90625 Hz; conditions IAC100, IAC089, IAC000 and Control (25 events each, 100 per recording).
-- The numeric `value` column in events.tsv is the source marker code and differs between the two groups (for example 3 means IAC050 in sub-01 to sub-10 and IAC100 in sub-11 to sub-20). Use `trial_type` to identify conditions.
+- The numeric `value` column in events.tsv is the source marker code and differs between the two groups (for example 3 means IAC050 in sub-01 to sub-10 and IAC100 in sub-11 to sub-20). Use `trial_type` to identify conditions; there the sound conditions carry the prefix `Audio/` (for example `Audio/IAC100`).
 - Behavioural experiments and computational modelling described in the paper are not part of this dataset.
 
 ## Participants

@@ -90,10 +90,5 @@
   "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
  },
  "layout_flags": [],
- "layout_verdict": "CONSISTENT",
- "plots": [
-  "channels_distribution.png",
-  "channels_quality.png",
-  "channels_sd_heatmap.png"
- ]
+ "layout_verdict": "CONSISTENT"
 }

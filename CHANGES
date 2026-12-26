@@ -1,3 +1,9 @@
+1.0.8	2026-12-26
+	- dataset_description.json: source version set to the upload date of the converted archive on OSF (2022-07-19).
+	- Events sidecar: `sample` column and condition names described; README explains the `Audio/` prefix.
+	- code/: conversion script takes the folder with the OSF archive as input; mentions of plots that are not in this copy removed.
+	- No recording, channel or event table changed.
+
 1.0.7	2026-12-25
 	- MeasurementDate in 13 SNIRF files reduced from month to year (year-01-01), as already done in the other 7; signals, time vectors, probe, events and all other fields are unchanged.
 
