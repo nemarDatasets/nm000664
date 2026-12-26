@@ -4,7 +4,7 @@
 
 fNIRS recordings made while participants passively listened to 400 Hz bandpass noise bursts (centred at 500 Hz, 5 s each, randomised order) with varying interaural coherence (IAC), while watching a silent subtitled film. Data were acquired with a NIRx NIRScout device (16 sources, 16 detectors, 760 and 850 nm) over the superior temporal gyrus and inferior parietal lobe (Luke et al. 2022).
 
-This is a BIDS-NIRS copy of the public OSF release. Signal samples, time vectors and probe layout come from the source SNIRF files; only SNIRF metadata tags were rewritten (subject label, acquisition date reduced to the year).
+This is a BIDS-NIRS copy of the public OSF release. Signal samples, time vectors and probe layout come from the source SNIRF files; only SNIRF metadata tags were rewritten (subject label, acquisition date set to the fixed anonymized placeholder `1985-01-01` / `00:00:00`.
 
 ## Contents
 
