@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Human cortical processing of interaural coherence",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 adults who passively listened to bandpass noise bursts centred at 500 Hz with varying interaural coherence while watching a silent subtitled film. Recordings cover the superior temporal gyrus and inferior parietal lobe. The data are a BIDS-NIRS conversion of the public OSF release accompanying Luke et al. (2022).",
-  "methods_description": "Data were acquired with a NIRx NIRScout system (16 sources, 16 detectors, 760 and 850 nm) in continuous-wave mode. Stimuli were 5 s bandpass noise bursts (400 Hz bandwidth, centred at 500 Hz) presented in randomised order with varying interaural coherence (IAC), plus a control condition. The recordings fall into two groups that differ in conditions and sampling rate. For sub-01 to sub-10, the sampling rate was 7.8125 Hz and the conditions were IAC100, IAC050, IAC025, IAC000 and Control (25 events each, 125 per recording). For sub-11 to sub-20, the sampling rate was 3.90625 Hz and the conditions were IAC100, IAC089, IAC000 and Control (25 events each, 100 per recording). The numeric value column in events.tsv is the source marker code and differs between the two groups, so trial_type should be used to identify conditions.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 adults who passively listened to 5-second bandpass noise bursts centred at 500 Hz with varying interaural coherence while watching a silent subtitled film. Data were acquired with a NIRx NIRScout system (16 sources, 16 detectors, 760 and 850 nm) covering the superior temporal gyrus and inferior parietal lobe. It is a BIDS-NIRS conversion of the public OSF release accompanying a study of human cortical processing of interaural coherence.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout device (16 sources, 16 detectors, 760 and 850 nm) over the superior temporal gyrus and inferior parietal lobe. Participants passively listened to randomised 5 s bandpass noise bursts with varying interaural coherence while watching a silent subtitled film. Sampling rates were 7.8125 Hz (sub-01 to sub-10) and 3.90625 Hz (sub-11 to sub-20).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -61,7 +61,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.58 GB (54 files)"
+    "577 MB (21 files)"
   ],
   "formats": [
     ".html",
@@ -74,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ef0ad43207ac214fd7a50a079b1c5e773438994fe1c88be2bc8e607b03f351a7"
+  "source_hash": "6ce19c931553e035637a03b74ed642c63df87ed6321e22adf1bcb2aee7fa13d1"
 }
